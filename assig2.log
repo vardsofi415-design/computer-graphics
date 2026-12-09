@@ -1,0 +1,53 @@
+﻿  prefix.cpp
+  pyramid.cpp
+  main.cpp
+  scene.cpp
+  utility.cpp
+  billboard.cpp
+  cube.cpp
+  cylinder.cpp
+  disc.cpp
+  extrusion.cpp
+  particle.cpp
+  particlesys.cpp
+  plane.cpp
+  sphere.cpp
+  sweep.cpp
+  terrain.cpp
+  torus.cpp
+  tsphere.cpp
+  chairs.cpp
+  composite1.cpp
+  composite2.cpp
+  Generating Code...
+  Compiling...
+  forest.cpp
+  ghost.cpp
+  person.cpp
+  room.cpp
+  sun.cpp
+  table.cpp
+  tcube.cpp
+  camera.cpp
+  face.cpp
+  fog.cpp
+  light.cpp
+  matrix.cpp
+  object3d.cpp
+  platform.cpp
+  skybox.cpp
+  snd.cpp
+  texture.cpp
+  vectr.cpp
+  vertex.cpp
+  viewfrustum.cpp
+  Generating Code...
+  Compiling...
+  fragmentshader.cpp
+  Noise3DTexture.cpp
+  shaderprogram.cpp
+  vertexshader.cpp
+  Generating Code...
+  Generating code
+  Finished generating code
+  assig2.vcxproj -> D:\2nd course\Computer Graphics\Basecode2025\FINAL_2025\build\assig2.exe
